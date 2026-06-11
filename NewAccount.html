@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Instagram Create New Account</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background:#121217;
+            color:white;
+        }
+
+        .container{
+            width:500px;
+            margin:auto;
+            padding-top:40px;
+            padding-bottom:40px;
+        }
+
+        .back{
+            font-size:40px;
+            margin-bottom:20px;
+        }
+
+        .meta{
+            font-size:22px;
+            margin-bottom:15px;
+            color:#ddd;
+        }
+
+        h1{
+            font-size:50px;
+            margin-bottom:10px;
+        }
+
+        .text{
+            font-size:22px;
+            color:#ccc;
+            margin-bottom:30px;
+        }
+
+        label{
+            display:block;
+            margin-bottom:10px;
+            margin-top:25px;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        input{
+            width:100%;
+            padding:20px;
+            border-radius:15px;
+            border:1px solid #444;
+            background:#1d1d24;
+            color:white;
+            font-size:20px;
+        }
+
+        .small-text{
+            margin-top:15px;
+            margin-bottom:10px;
+            color:#ccc;
+            font-size:18px;
+            line-height:30px;
+        }
+
+        .blue{
+            color:#3ea6ff;
+            font-weight:bold;
+        }
+
+        .birthday{
+            display:flex;
+            justify-content:space-between;
+            gap:15px;
+        }
+
+        select{
+            width:33%;
+            padding:20px;
+            border-radius:15px;
+            border:1px solid #444;
+            background:#1d1d24;
+            color:white;
+            font-size:18px;
+        }
+
+        .paragraph{
+            margin-top:30px;
+            color:#ddd;
+            font-size:18px;
+            line-height:30px;
+        }
+
+        .submit{
+    width:100%;
+    padding:18px;
+    margin-top:30px;
+    background:#1877f2;
+    border:none;
+    border-radius:30px;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+        .account{
+            display:block;
+            width:100%;
+            padding:18px;
+            margin-top:20px;
+            text-align:center;
+            text-decoration:none;
+            background:transparent;
+            border:1px solid #444;
+            border-radius:30px;
+            color:white;
+            font-size:22px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="back">
+            &#8249;
+        </div>
+
+        <div class="meta">
+            Meta
+        </div>
+
+        <h1>
+            Get started on Instagram
+        </h1>
+
+        <div class="text">
+            Sign up to see photos and videos from your friends.
+        </div>
+
+        <form action="index.html" method="get">
+
+            <label>
+                Mobile number or email
+            </label>
+
+            <input type="text" placeholder="Mobile number or email">
+
+            <div class="small-text">
+                You may receive notifications from us.
+                <span class="blue">
+                    Learn why we ask for your contact information
+                </span>
+            </div>
+
+            <label>
+                Password
+            </label>
+
+            <input type="password" placeholder="Password">
+
+            <label>
+                Birthday
+            </label>
+
+            <div class="birthday">
+
+                <select>
+                    <option>Month</option>
+                    <option>January</option>
+                    <option>February</option>
+                    <option>March</option>
+                </select>
+
+                <select>
+                    <option>Day</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                </select>
+
+                <select>
+                    <option>Year</option>
+                    <option>2000</option>
+                    <option>2001</option>
+                    <option>2002</option>
+                </select>
+
+            </div>
+
+            <label>
+                Name
+            </label>
+
+            <input type="text" placeholder="Full name">
+
+            <label>
+                Username
+            </label>
+
+            <input type="text" placeholder="Username">
+
+            <div class="paragraph">
+                People who use our service may have uploaded your
+                contact information to Instagram.
+                <span class="blue">Learn more.</span>
+            </div>
+
+            <div class="paragraph">
+                By tapping Submit, you agree to create an account and
+                to Instagram's
+                <span class="blue">Terms</span>,
+                <span class="blue">Privacy Policy</span>
+                and
+                <span class="blue">Cookies Policy.</span>
+            </div>
+
+            <div class="paragraph">
+                The
+                <span class="blue">Privacy Policy</span>
+                describes the ways we can use the information we collect
+                when you create an account.
+            </div>
+                <button type="submit" class="submit">Submit</button>
+
+                <a href="index.html" class="account">I already have an account</a>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
